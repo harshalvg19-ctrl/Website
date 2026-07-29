@@ -1,16 +1,16 @@
-# nes_voice website
+# speak_up website
 
 A small marketing/docs/playground site for [nes_voice](https://github.com/Brainspark1/macroroni),
 a Python library for adding voice-controlled interfaces to NES emulator
-games — built with React + Vite, ready to deploy on Vercel. The Playground
+games built with React + Vite, ready to deploy on Vercel. The Playground
 page runs GAMEBERT, the model powering nes_voice, **entirely in the
-browser** via ONNX Runtime (transformers.js) — no server, no API key, no
+browser** via ONNX Runtime (transformers.js). No server, no API key, no
 backend at all.
 
 ## One-time setup: convert the model to ONNX
 
 The browser can only run ONNX models, and the Hugging Face checkpoint is
-PyTorch — so before the Playground works, you need to convert it once,
+PyTorch, so before the Playground works, you need to convert it once,
 locally, in Python.
 
 ```bash
@@ -20,7 +20,7 @@ python convert_to_onnx.py
 python quantize_onnx.py   # optional, but shrinks ~250MB down to ~65MB
 ```
 
-Then copy the output into the site — see `public/models/token_bert/README.md`
+Then copy the output into the site — see `public/models/GAMEBERT/README.md`
 for the exact file list expected. This is a one-time step per person setting
 up the project; the converted files aren't committed to git (they're binary
 and tens of MB — regenerate them from the script instead).
@@ -50,7 +50,7 @@ since everything happens in the browser.
 scripts/
   convert_to_onnx.py   Run once, locally: PyTorch → ONNX
   quantize_onnx.py      Optional: shrinks the ONNX file for faster loading
-public/models/token_bert/   Where the converted model files live (gitignored)
+public/models/GAMEBERT/   Where the converted model files live (gitignored)
 src/
   lib/classifier.js     Singleton that loads the model once and reuses it
   components/           Header, Footer, and the two visual "pipeline" widgets
