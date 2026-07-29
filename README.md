@@ -1,6 +1,6 @@
 # speak_up website
 
-A small marketing/docs/playground site for [nes_voice](https://github.com/Brainspark1/macroroni),
+A small marketing/docs/playground site for [speak_up](https://github.com/Brainspark1/speak_up),
 a Python library for adding voice-controlled interfaces to NES emulator
 games built with React + Vite, ready to deploy on Vercel. The Playground
 page runs GAMEBERT, the model powering nes_voice, **entirely in the
