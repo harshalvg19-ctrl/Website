@@ -1,3 +1,4 @@
+import onnxruntime
 
 from onnxruntime.quantization import quantize_dynamic, QuantType
 

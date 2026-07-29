@@ -73,8 +73,8 @@ function Home() {
       <section className="section container">
         <div className="section-head">
           <span className="eyebrow">team</span>
-          <h2>Built by four people, one weekend</h2>
-          <p>
+          <h2>Built by four people, one summer</h2>
+          <p> 
             The Super Mario Bros. integration on this site is Speak Up's
             reference implementation — built with{" "}
             <a
